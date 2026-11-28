@@ -1,0 +1,6 @@
+total 16
+drwxr-xr-x 2 sai_rudra sai_rudra 4096 Nov 28 22:50 .
+drwxr-xr-x 8 sai_rudra sai_rudra 4096 Nov 28 22:48 ..
+-rw-r--r-- 1 sai_rudra sai_rudra    0 Nov 28 22:50 file_listing.txt
+-rw-r--r-- 1 sai_rudra sai_rudra  536 Nov 28 22:50 system_info.txt
+-rw-r--r-- 1 sai_rudra sai_rudra   51 Nov 28 22:50 user_info.txt
