@@ -1,0 +1,7 @@
+Status code: 200
+Username: sai-2008411
+Name: None
+Public repos: 10
+Followers: 0
+Profile URL: https://github.com/sai-2008411
+Saved to api_output.json
