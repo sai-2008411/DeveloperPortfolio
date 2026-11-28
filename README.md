@@ -37,4 +37,4 @@ Resume (PDF), learning roadmap (`roadmap.md`) and a LinkedIn profile screenshot.
 
 ## Links
 - GitHub: https://github.com/sai-2008411
-- LinkedIn: YOUR-LINKEDIN-URL
+- LinkedIn: https://www.linkedin.com/in/sairudra-sharma-017970433/
