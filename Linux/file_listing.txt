@@ -1,6 +1,11 @@
-total 16
+total 36
 drwxr-xr-x 2 sai_rudra sai_rudra 4096 Nov 28 22:50 .
-drwxr-xr-x 8 sai_rudra sai_rudra 4096 Nov 28 22:48 ..
--rw-r--r-- 1 sai_rudra sai_rudra    0 Nov 28 22:50 file_listing.txt
--rw-r--r-- 1 sai_rudra sai_rudra  536 Nov 28 22:50 system_info.txt
--rw-r--r-- 1 sai_rudra sai_rudra   51 Nov 28 22:50 user_info.txt
+drwxr-xr-x 8 sai_rudra sai_rudra 4096 Nov 28 22:50 ..
+-rw-r--r-- 1 sai_rudra sai_rudra 2259 Nov 28 22:50 cpu.txt
+-rw-r--r-- 1 sai_rudra sai_rudra 1197 Nov 28 22:50 disk_usage.txt
+-rw-r--r-- 1 sai_rudra sai_rudra    0 Nov 28 22:51 file_listing.txt
+-rw-r--r-- 1 sai_rudra sai_rudra  207 Nov 28 22:50 memory.txt
+-rw-r--r-- 1 sai_rudra sai_rudra 2181 Nov 28 22:50 processes.txt
+-rw-r--r-- 1 sai_rudra sai_rudra  536 Nov 28 22:51 system_info.txt
+-rw-r--r-- 1 sai_rudra sai_rudra   62 Nov 28 22:50 uptime.txt
+-rw-r--r-- 1 sai_rudra sai_rudra   51 Nov 28 22:51 user_info.txt
