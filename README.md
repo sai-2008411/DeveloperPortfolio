@@ -1,40 +1,25 @@
 # DeveloperPortfolio
 
-A Beginner Developer Ecosystem Portfolio built as my semester capstone. It shows the skills from all four labs: Linux, shell scripting, Git and APIs, and Markdown with professional profiles.
+A Beginner Developer Ecosystem Portfolio built as my semester capstone.
 
-## Repository Structure
+- GitHub: https://github.com/sai-2008411
+- LinkedIn: https://www.linkedin.com/in/sairudra-sharma-017970433
+- Website: https://sai-2008411.github.io/DeveloperPortfolio
 
 ## Sections
+1. **Linux/** (Q1): system profile, binary conversion, command outputs
+2. **ShellScripts/** (Q2): `sysinfo.sh` and `backup.sh`
+3. **API/** (Q3): GitHub and JSONPlaceholder API data, plus a summary
+4. **Portfolio/** (Q4): resume, learning roadmap
 
-### Q1 - Linux
-System information and command outputs (`uname`, `df`, `free`, `lscpu`, `ps`, etc.) saved as text files.
+## Screenshots
+![Backup demo](Screenshots/backup_demo.png)
+![GitHub profile](Screenshots/github_profile.png)
+![LinkedIn profile](Screenshots/linkedin_profile.png)
 
-### Q2 - Shell Scripts
-- `sysinfo.sh`: prints basic system information
-- `backup.sh`: creates a timestamped backup of a folder
-- `greet.sh`: greets a user by name
-
-Run them with:
+## Run the scripts
 ```bash
-cd ShellScripts
-chmod +x *.sh
-./sysinfo.sh
-./backup.sh
-./greet.sh YourName
+chmod +x ShellScripts/*.sh
+./ShellScripts/sysinfo.sh
+./ShellScripts/backup.sh ~/DeveloperPortfolio
 ```
-
-### Q3 - API
-`response.json` holds the GitHub API response, and `api_script.py` fetches and prints profile data using Python.
-
-```bash
-cd API
-pip install requests
-python3 api_script.py
-```
-
-### Q4 - Portfolio
-Resume (PDF), learning roadmap (`roadmap.md`) and a LinkedIn profile screenshot.
-
-## Links
-- GitHub: https://github.com/sai-2008411
-- LinkedIn: https://www.linkedin.com/in/sairudra-sharma-017970433/
